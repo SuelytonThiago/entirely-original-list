@@ -1,0 +1,138 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#task-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#task-title p {
+    background-color: rgba(0, 37, 160, 0.2);
+    color: #106cff;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+#task-title h1 {
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #222;
+}
+
+#progress-bar {
+  background-color: #ccc;
+  width: 100%;
+}
+
+#progress {
+  width: 40%;
+  background-color: #45e067;
+}
+
+#progress,
+#progress-bar {
+  margin-top: 10px;
+  height: 15px;
+  border-radius: 25px;
+}
+
+main {
+}
+
+.tasks-container {
+
+}
+
+.task {
+    display: flex;
+    padding: 30px;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.content {
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.content p {
+    color: #222;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.content p::first-letter {
+    text-transform: uppercase;
+}
+
+.completed p {
+    text-decoration: line-through;
+}
+
+#delete-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.task-creator {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  border: 1px solid #ccc;
+}
+
+.task-creator input {
+  width: 600px;
+  height: 35px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.task-creator input:focus {
+  outline: none;
+  border: 1px solid #797979;
+}
+
+.add-task-button {
+  width: 100px;
+  display: flex;
+  height: 35px;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+  border: none;
+  border-radius: 25px;
+}
+
+.btn-disabled {
+  color: #ccc;
+  background-color: #efefef;
+  cursor: not-allowed;
+}
+
+
+.fa-trash-can {
+    color: #e92121;
+    font-size: 20px;
+}
